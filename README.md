@@ -1,73 +1,55 @@
-# Welcome to your Lovable project
+3R Awareness Website
 
-## Project info
+Reduce • Reuse • Recycle
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Project Overview
 
-## How can I edit this code?
+The 3R Awareness Website is an educational and interactive web platform designed to promote environmental sustainability by spreading awareness about the three core principles: Reduce, Reuse, and Recycle.
 
-There are several ways of editing your application.
+This website helps users understand the importance of proper waste management and encourages eco-friendly habits through structured and easy-to-understand content.
 
-**Use Lovable**
+Objectives
+To educate users about environmental sustainability
+To promote the concept of Reduce, Reuse, and Recycle
+To encourage responsible waste management practices
+To provide a simple and user-friendly learning platform
+Features
+Informative sections on Reduce, Reuse, and Recycle
+Content related to waste management and sustainability
+Interactive elements such as tips, suggestions, or quizzes (if implemented)
+Responsive design for different screen sizes
+Clean and simple user interface
+Technologies Used
+Frontend: HTML, CSS, JavaScript
+Backend: (Mention if used, e.g., Flask / Node.js, otherwise remove)
+Database: (Mention if used, otherwise remove)
+Project Structure
+/3R-Awareness-Website
+│── index.html  
+│── about.html  
+│── reduce.html  
+│── reuse.html  
+│── recycle.html  
+│── css/  
+│   └── style.css  
+│── js/  
+│   └── script.js  
+│── images/  
+Installation and Setup
+Clone the repository
+git clone https://github.com/your-username/3r-awareness-website.git
+Navigate to the project folder
+cd 3r-awareness-website
+Open index.html in your browser
+Usage
+Open the website in a browser
+Navigate through different sections
+Learn about 3R principles and apply them in daily life
+Future Enhancements
+Add user login and tracking system
+Include more interactive quizzes and activities
+Integrate real-time waste management data
+Improve UI/UX design
+Conclusion
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+The 3R Awareness Website is a step toward promoting sustainable living by educating users and encouraging small changes that can have a positive impact on the environment.
